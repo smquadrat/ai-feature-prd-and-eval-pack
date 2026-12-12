@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inbound Lead Router: Eval Pack</title>
+<style>
+:root { color-scheme: light dark; }
+.viz-root {
+  --surface-0: #f7f7f5; --surface-1: #ffffff; --border: #e3e3df; --grid: #ececea;
+  --text-primary: #191919; --text-secondary: #666666;
+  --series-1: #257de0; --series-2: #f47230; --series-3: #00b894; --series-4: #f2a600;
+  --pass: #0a7a28; --fail: #c0362c; --muted: #8a8a85;
+  --banner-mock: #4a4a46; --banner-cli: #6a4ce2; --banner-api: #0b5cad;
+}
+@media (prefers-color-scheme: dark) {
+  .viz-root {
+    --surface-0: #121212; --surface-1: #191919; --border: #2e2e2c; --grid: #262624;
+    --text-primary: #efefef; --text-secondary: #9c9c9c;
+    --series-1: #338ced; --series-2: #e76624; --series-3: #00a888; --series-4: #d28e05;
+    --pass: #3cb95a; --fail: #ef6b60; --muted: #77776f;
+    --banner-mock: #3a3a37; --banner-cli: #5b43c4; --banner-api: #1d6fc2;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--surface-0); color: var(--text-primary);
+  font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+main { max-width: 1120px; margin: 0 auto; padding: 32px 24px 64px; }
+h1 { font-size: 22px; margin: 0 0 4px; letter-spacing: -0.01em; }
+h2 { font-size: 16px; margin: 40px 0 8px; }
+p.sub, p.note { color: var(--text-secondary); margin: 0 0 16px; }
+.banner { color: #fff; padding: 14px 18px; border-radius: 6px; font-weight: 600; letter-spacing: 0.02em; }
+.banner small { display: block; font-weight: 400; opacity: 0.85; margin-top: 4px; letter-spacing: 0; }
+.banner.mock { background: var(--banner-mock); } .banner.cli { background: var(--banner-cli); } .banner.api { background: var(--banner-api); }
+.meta { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 16px 0 0; }
+.meta div { background: var(--surface-1); border: 1px solid var(--border); border-radius: 6px; padding: 10px 12px; }
+.meta span { display: block; color: var(--text-secondary); font-size: 12px; }
+.summary { background: var(--surface-1); border: 1px solid var(--border); border-radius: 6px; padding: 14px 18px; margin-top: 16px; }
+.summary ul { margin: 6px 0 0; padding-left: 18px; }
+table { width: 100%; border-collapse: collapse; background: var(--surface-1); border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { font-size: 12px; color: var(--text-secondary); font-weight: 600; background: var(--surface-0); }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+tr:last-child td { border-bottom: none; }
+.status { font-weight: 600; font-size: 12px; }
+.PASS { color: var(--pass); } .FAIL { color: var(--fail); } .NOT_JUDGED { color: var(--muted); }
+.ok { color: var(--pass); font-weight: 600; } .bad { color: var(--fail); font-weight: 600; }
+code { font: 12px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; }
+td code { white-space: nowrap; }
+.chart { background: var(--surface-1); border: 1px solid var(--border); border-radius: 6px; padding: 16px; }
+.charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 12px; }
+.legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 12px; color: var(--text-secondary); margin-bottom: 8px; }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+svg text { fill: var(--text-secondary); font-size: 11px; }
+svg .val { fill: var(--text-primary); }
+svg rect.bar:hover, svg circle.pt:hover { opacity: 0.8; }
+.tag { display: inline-block; font: 11px/1.6 ui-monospace, monospace; padding: 0 6px; border-radius: 3px;
+  border: 1px solid var(--border); margin: 0 4px 2px 0; }
+footer { margin-top: 40px; color: var(--text-secondary); font-size: 12px; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 20px; }
+.cards a { display: block; background: var(--surface-1); border: 1px solid var(--border); border-radius: 6px;
+  padding: 14px 16px; color: var(--text-primary); text-decoration: none; }
+.cards a:hover { border-color: var(--series-1); }
+.cards span { display: block; color: var(--text-secondary); font-size: 13px; margin-top: 4px; }
+</style></head>
+<body class="viz-root"><main>
+<h1>Inbound Lead Router</h1>
+<p class="sub">An evaluation harness for an AI lead router: the PRD, the routing policy, 100 synthetic test cases and the results so far.</p>
+<div class="cards">
+<a href="benchmark_report.html"><strong>Benchmark report</strong><span>Two rule-based baselines on all 100 cases, dev vs held-out, with each miss listed.</span></a>
+<a href="runs/ollama__gemma4-e4b.html"><strong>Local model report</strong><span>Three Gemma 4 E4B versions and the rules on the same 100 cases, run on a laptop through Ollama, with each miss listed.</span></a>
+<a href="model_matrix.html"><strong>Model comparison</strong><span>Rules and three Gemma 4 E4B versions side by side on the same 100 cases.</span></a>
+<a href="https://github.com/smquadrat/ai-feature-prd-and-eval-pack/blob/main/docs/PRD_inbound_lead_routing.md"><strong>PRD and ROI model</strong><span>Problem, release gates, a synthetic ROI model and the rollout plan.</span></a>
+<a href="https://github.com/smquadrat/ai-feature-prd-and-eval-pack/blob/main/docs/deployment_memo.md"><strong>Deployment memo</strong><span>How a shadow pilot would run, with review rules and owners.</span></a>
+<a href="https://github.com/smquadrat/ai-feature-prd-and-eval-pack/blob/main/docs/routing_and_qualification_policy.md"><strong>Routing policy</strong><span>The five rules each decision has to cite.</span></a>
+<a href="https://github.com/smquadrat/ai-feature-prd-and-eval-pack"><strong>Source code</strong><span>Harness, tests and the CI regression gate.</span></a>
+</div>
+<footer>Published from the <code>reports/</code> folder by <code>.github/workflows/pages.yml</code>.</footer>
+</main></body></html>

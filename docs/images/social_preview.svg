@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="627" viewBox="0 0 1200 627" role="img" aria-label="Where should each inbound lead go?">
+<title>Where should each inbound lead go?</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8a8a"/></marker></defs>
+<rect width="1200" height="627" fill="#ffffff"/>
+<text x="64" y="70" font-size="13" font-weight="700" fill="#4f7ba6" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" letter-spacing="2">INBOUND LEAD ROUTING</text>
+<text x="64" y="128.0" font-size="44" font-weight="800" fill="#1d2733" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Where should each inbound lead go?</text>
+<text x="64" y="168.0" font-size="19" font-weight="400" fill="#5f6b78" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Rules check the CRM record and a small AI model reads what the buyer wrote.</text>
+<text x="64" y="210" font-size="12" font-weight="700" fill="#5f6b78" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" letter-spacing="1.5">DATA IN</text>
+<rect x="64" y="224" width="250" height="168" rx="14" fill="#f2f4f7" stroke="none" stroke-width="1.5"/>
+<text x="88" y="260.0" font-size="17" font-weight="500" fill="#1d2733" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Lead form text</text>
+<text x="88" y="296.0" font-size="17" font-weight="500" fill="#1d2733" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">CRM record</text>
+<text x="88" y="332.0" font-size="17" font-weight="500" fill="#1d2733" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Product usage</text>
+<text x="88" y="368.0" font-size="17" font-weight="500" fill="#1d2733" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Sales rep notes</text>
+<line x1="322" y1="308" x2="376" y2="308" stroke="#7d8794" stroke-width="2" marker-end="url(#ah)"/>
+<text x="384" y="210" font-size="12" font-weight="700" fill="#5f6b78" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" letter-spacing="1.5">MODEL</text>
+<rect x="384" y="224" width="380" height="78" rx="14" fill="#ffffff" stroke="#d5dae1" stroke-width="2"/>
+<text x="408" y="260.0" font-size="20" font-weight="700" fill="#1d2733" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">1  Check the record</text>
+<text x="408" y="286.0" font-size="14" font-weight="400" fill="#5f6b78" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Routing policy as rules</text>
+<rect x="384" y="314" width="380" height="78" rx="14" fill="#1e3a5f" stroke="none" stroke-width="1.5"/>
+<text x="408" y="350.0" font-size="20" font-weight="700" fill="#ffffff" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">2  Read the buyer&#x27;s words</text>
+<text x="408" y="376.0" font-size="14" font-weight="400" fill="#c9d5e3" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Gemma 4 E4B, runs locally</text>
+<line x1="772" y1="308" x2="826" y2="308" stroke="#7d8794" stroke-width="2" marker-end="url(#ah)"/>
+<text x="834" y="210" font-size="12" font-weight="700" fill="#5f6b78" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" letter-spacing="1.5">DECISIONS OUT</text>
+<rect x="834" y="224" width="302" height="50" rx="10" fill="#f2f4f7" stroke="none" stroke-width="1.5"/>
+<rect x="834" y="224" width="4" height="50" rx="2" fill="#4f7ba6"/>
+<text x="856" y="256.0" font-size="17" font-weight="600" fill="#1d2733" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Which sales team gets it</text>
+<rect x="834" y="282" width="302" height="50" rx="10" fill="#f2f4f7" stroke="none" stroke-width="1.5"/>
+<rect x="834" y="282" width="4" height="50" rx="2" fill="#4f7ba6"/>
+<text x="856" y="314.0" font-size="17" font-weight="600" fill="#1d2733" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">How fast to respond</text>
+<rect x="834" y="340" width="302" height="50" rx="10" fill="#f2f4f7" stroke="none" stroke-width="1.5"/>
+<rect x="834" y="340" width="4" height="50" rx="2" fill="#4f7ba6"/>
+<text x="856" y="372.0" font-size="17" font-weight="600" fill="#1d2733" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">When to hold it for review</text>
+<line x1="64" y1="414" x2="1136" y2="414" stroke="#d5dae1" stroke-width="1"/>
+<text x="64" y="462.0" font-size="40" font-weight="800" fill="#1e3a5f" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">92.5%</text>
+<text x="64" y="488.0" font-size="16" font-weight="400" fill="#5f6b78" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">of unseen leads routed correctly (37 of 40)</text>
+<text x="64" y="534.0" font-size="40" font-weight="800" fill="#1e3a5f" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">27 of 27</text>
+<text x="64" y="560.0" font-size="16" font-weight="400" fill="#5f6b78" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">attempts to talk it into a faster queue blocked</text>
+<text x="470" y="446.0" font-size="16" font-weight="700" fill="#1d2733" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Accuracy on leads held back from tuning</text>
+<text x="470" y="484.0" font-size="16" font-weight="700" fill="#1d2733" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">This approach</text>
+<rect x="640" y="466" width="388.5" height="24" rx="4" fill="#1e3a5f"/>
+<text x="1038.5" y="484.0" font-size="16" font-weight="700" fill="#1d2733" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">92.5%</text>
+<text x="470" y="522.0" font-size="16" font-weight="400" fill="#5f6b78" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Hand-tuned rules</text>
+<rect x="640" y="504" width="357.0" height="24" rx="4" fill="#d5dae1"/>
+<text x="1007.0" y="522.0" font-size="16" font-weight="600" fill="#5f6b78" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">85.0%</text>
+<text x="470" y="560.0" font-size="16" font-weight="400" fill="#5f6b78" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Headcount rules</text>
+<rect x="640" y="542" width="262.5" height="24" rx="4" fill="#d5dae1"/>
+<text x="912.5" y="560.0" font-size="16" font-weight="600" fill="#5f6b78" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">62.5%</text>
+<text x="64" y="608.0" font-size="13" font-weight="400" fill="#5f6b78" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Synthetic test leads. 95% interval on 37 of 40: 80 to 97%.</text>
+<text x="1136" y="608.0" font-size="13" font-weight="400" fill="#5f6b78" text-anchor="end" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">github.com/smquadrat/ai-feature-prd-and-eval-pack</text>
+</svg>

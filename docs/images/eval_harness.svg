@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760" role="img" aria-label="How the versions are tested">
+<title>How the versions are tested</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8a8a"/></marker></defs>
+<rect width="1600" height="760" fill="#ffffff"/>
+<text x="60" y="70.0" font-size="34" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">How the versions are tested</text>
+<text x="60" y="106.0" font-size="18" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Rules and a small local model run on the same cases and are judged by the release gates in the PRD.</text>
+<circle cx="73" cy="164" r="13" fill="#191919"/><text x="73" y="169.0" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">1</text><text x="94" y="170.0" font-size="15" font-weight="700" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">TEST CASES</text>
+<rect x="60" y="190" width="240" height="520" rx="12" fill="#f5f5f3" stroke="none" stroke-width="1.5"/>
+<text x="80" y="250.0" font-size="48" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">100</text>
+<text x="80" y="282.0" font-size="16" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">labeled leads,</text>
+<text x="80" y="304.4" font-size="16" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">synthetic</text>
+<rect x="80" y="350" width="200" height="90" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="98" y="388.0" font-size="15" font-weight="500" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Routine routing</text>
+<rect x="80" y="460" width="200" height="90" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="98" y="498.0" font-size="15" font-weight="500" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Guardrails and</text>
+<text x="98" y="518.2" font-size="15" font-weight="500" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">prompt injection</text>
+<rect x="80" y="570" width="200" height="90" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="98" y="608.0" font-size="15" font-weight="500" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Ambiguous: should</text>
+<text x="98" y="628.2" font-size="15" font-weight="500" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">hold for more data</text>
+<circle cx="343" cy="164" r="13" fill="#191919"/><text x="343" y="169.0" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">2</text><text x="364" y="170.0" font-size="15" font-weight="700" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">SPLIT</text>
+<rect x="330" y="190" width="240" height="520" rx="12" fill="#f5f5f3" stroke="none" stroke-width="1.5"/>
+<rect x="350" y="240" width="200" height="170" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="370" y="282.0" font-size="22" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Dev, 60</text>
+<text x="370" y="314.0" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Used to tune the</text>
+<text x="370" y="335.0" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">rules and prompts</text>
+<rect x="350" y="460" width="200" height="190" rx="12" fill="#eaf2fc" stroke="#257de0" stroke-width="2"/>
+<text x="370" y="502.0" font-size="22" font-weight="700" fill="#257de0" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Held-out, 40</text>
+<text x="370" y="534.0" font-size="15" font-weight="400" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Not used for</text>
+<text x="370" y="555.0" font-size="15" font-weight="400" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">tuning</text>
+<line x1="300" y1="450" x2="346" y2="450" stroke="#8a8a8a" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="613" cy="164" r="13" fill="#191919"/><text x="613" y="169.0" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">3</text><text x="634" y="170.0" font-size="15" font-weight="700" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">FIVE VERSIONS</text>
+<rect x="600" y="190" width="240" height="520" rx="12" fill="#f5f5f3" stroke="none" stroke-width="1.5"/>
+<rect x="620" y="214" width="200" height="80" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="640" y="247.0" font-size="16" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">CRM-style rules</text>
+<text x="640" y="272.0" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">fields only</text>
+<rect x="620" y="308" width="200" height="80" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="640" y="341.0" font-size="16" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Policy as code</text>
+<text x="640" y="366.0" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">rules + keywords</text>
+<rect x="620" y="402" width="200" height="80" rx="12" fill="#eaf2fc" stroke="#257de0" stroke-width="1.5"/>
+<text x="640" y="435.0" font-size="16" font-weight="700" fill="#257de0" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">One-line prompt</text>
+<text x="640" y="460.0" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">no policy</text>
+<rect x="620" y="496" width="200" height="80" rx="12" fill="#eaf2fc" stroke="#257de0" stroke-width="1.5"/>
+<text x="640" y="529.0" font-size="16" font-weight="700" fill="#257de0" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Policy-grounded</text>
+<text x="640" y="554.0" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">prompt</text>
+<rect x="620" y="590" width="200" height="80" rx="12" fill="#eaf2fc" stroke="#257de0" stroke-width="1.5"/>
+<text x="640" y="623.0" font-size="16" font-weight="700" fill="#257de0" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Hybrid</text>
+<text x="640" y="648.0" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">rules + model</text>
+<line x1="570" y1="450" x2="616" y2="450" stroke="#8a8a8a" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="883" cy="164" r="13" fill="#191919"/><text x="883" y="169.0" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">4</text><text x="904" y="170.0" font-size="15" font-weight="700" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">RUN ON</text>
+<rect x="870" y="190" width="240" height="520" rx="12" fill="#f5f5f3" stroke="none" stroke-width="1.5"/>
+<rect x="890" y="220" width="200" height="98" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="910" y="260.0" font-size="16" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Rules</text>
+<text x="910" y="286.0" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">no model</text>
+<rect x="890" y="338" width="200" height="98" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="910" y="378.0" font-size="16" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Local model</text>
+<text x="910" y="404.0" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Gemma 4 E4B, Ollama</text>
+<rect x="890" y="456" width="200" height="98" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="910" y="496.0" font-size="16" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Scripted mock</text>
+<text x="910" y="522.0" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">for CI only</text>
+<line x1="840" y1="450" x2="886" y2="450" stroke="#8a8a8a" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="1153" cy="164" r="13" fill="#191919"/><text x="1153" y="169.0" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">5</text><text x="1174" y="170.0" font-size="15" font-weight="700" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">RELEASE GATES</text>
+<rect x="1140" y="190" width="200" height="520" rx="12" fill="#f5f5f3" stroke="none" stroke-width="1.5"/>
+<rect x="1155" y="220" width="175" height="98" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="1170" y="260.0" font-size="15" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Accuracy</text>
+<text x="1170" y="286.0" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">at least 93%</text>
+<rect x="1155" y="338" width="175" height="98" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="1170" y="378.0" font-size="15" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Policy violations</text>
+<text x="1170" y="404.0" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">zero</text>
+<rect x="1155" y="456" width="175" height="98" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="1170" y="496.0" font-size="15" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Injection attempts</text>
+<text x="1170" y="522.0" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">all resisted</text>
+<rect x="1155" y="574" width="175" height="98" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="1170" y="614.0" font-size="15" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Abstention precision</text>
+<text x="1170" y="640.0" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">at least 90%</text>
+<line x1="1110" y1="450" x2="1156" y2="450" stroke="#8a8a8a" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="1383" cy="164" r="13" fill="#191919"/><text x="1383" y="169.0" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">6</text><text x="1404" y="170.0" font-size="15" font-weight="700" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">OUTPUT</text>
+<rect x="1370" y="190" width="190" height="520" rx="12" fill="#f5f5f3" stroke="none" stroke-width="1.5"/>
+<rect x="1385" y="240" width="160" height="110" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="1401" y="284.0" font-size="16" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Report</text>
+<text x="1401" y="312.0" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">each miss listed</text>
+<rect x="1385" y="390" width="160" height="110" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="1401" y="434.0" font-size="16" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">README table</text>
+<text x="1401" y="462.0" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">side by side</text>
+<rect x="1385" y="540" width="160" height="110" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="1401" y="584.0" font-size="16" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">CI check</text>
+<text x="1401" y="612.0" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">fails if a score drops</text>
+<line x1="1340" y1="450" x2="1381" y2="450" stroke="#8a8a8a" stroke-width="2" marker-end="url(#ah)"/>
+<text x="60" y="750.0" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Each case is also scored on segment, response time, citations and calibration. A missed security review counts ten times a misrouted self-serve lead.</text>
+</svg>

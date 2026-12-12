@@ -1,0 +1,4 @@
+# Optional. Only needed for the unused --mode anthropic / --mode openai backends.
+-r requirements.txt
+anthropic>=2.17
+openai>=3.0

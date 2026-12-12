@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+eval_traces.db
+eval_checkpoints/
+.env
+reports/ci_mock_report.html
+reports/ci_mock_results.json
+reports/live_report.html
+reports/live_results.json
+reports/results/partial/
+reports/runs/partial/

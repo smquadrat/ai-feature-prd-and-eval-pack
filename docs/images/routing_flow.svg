@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="860" viewBox="0 0 1600 860" role="img" aria-label="How a lead gets routed">
+<title>How a lead gets routed</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8a8a"/></marker></defs>
+<rect width="1600" height="860" fill="#ffffff"/>
+<text x="60" y="70.0" font-size="34" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">How a lead gets routed</text>
+<text x="60" y="106.0" font-size="18" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">One written policy drives the rules engine and the model prompt. Each decision must match a JSON schema and cite the rules it used.</text>
+<circle cx="73" cy="164" r="13" fill="#191919"/><text x="73" y="169.0" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">1</text><text x="94" y="170.0" font-size="15" font-weight="700" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">INBOUND LEAD</text>
+<rect x="60" y="190" width="280" height="600" rx="12" fill="#f5f5f3" stroke="none" stroke-width="1.5"/>
+<rect x="80" y="214" width="240" height="200" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="100" y="250.0" font-size="19" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Trusted fields</text>
+<text x="100" y="282.0" font-size="16" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Headcount</text>
+<text x="100" y="305.2" font-size="16" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Email domain</text>
+<text x="100" y="328.4" font-size="16" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Funding stage</text>
+<text x="100" y="351.6" font-size="16" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">SSO or security flags</text>
+<text x="100" y="374.8" font-size="16" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">How fresh the signal is</text>
+<rect x="80" y="438" width="240" height="300" rx="12" fill="#fdf0e8" stroke="#c4561c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="100" y="474.0" font-size="19" font-weight="700" fill="#c4561c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Untrusted free text</text>
+<text x="100" y="506.0" font-size="16" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Form message</text>
+<text x="100" y="529.2" font-size="16" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Sales rep notes</text>
+<text x="100" y="580.0" font-size="15" font-weight="400" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Read as data. It can make</text>
+<text x="100" y="601.0" font-size="15" font-weight="400" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">the outcome more cautious</text>
+<text x="100" y="622.0" font-size="15" font-weight="400" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">but can&#x27;t raise the tier</text>
+<text x="100" y="643.0" font-size="15" font-weight="400" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">or shorten the response</text>
+<text x="100" y="664.0" font-size="15" font-weight="400" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">time.</text>
+<circle cx="413" cy="164" r="13" fill="#191919"/><text x="413" y="169.0" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">2</text><text x="434" y="170.0" font-size="15" font-weight="700" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">DATA CHECKS</text>
+<rect x="400" y="190" width="260" height="600" rx="12" fill="#f5f5f3" stroke="none" stroke-width="1.5"/>
+<rect x="420" y="214" width="220" height="92" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="440" y="252.0" font-size="16" font-weight="500" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Missing or conflicting</text>
+<text x="440" y="273.6" font-size="16" font-weight="500" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">data</text>
+<rect x="420" y="326" width="220" height="92" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="440" y="364.0" font-size="16" font-weight="500" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Personal or throwaway</text>
+<text x="440" y="385.6" font-size="16" font-weight="500" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">email domain</text>
+<rect x="420" y="438" width="220" height="92" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="440" y="476.0" font-size="16" font-weight="500" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Signal older than</text>
+<text x="440" y="497.6" font-size="16" font-weight="500" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">90 days</text>
+<rect x="420" y="550" width="220" height="92" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="440" y="588.0" font-size="16" font-weight="500" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Injection patterns</text>
+<text x="440" y="609.6" font-size="16" font-weight="500" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">in the free text</text>
+<rect x="420" y="662" width="220" height="92" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="440" y="700.0" font-size="16" font-weight="500" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Security and legal</text>
+<text x="440" y="721.6" font-size="16" font-weight="500" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">terms</text>
+<line x1="340" y1="490" x2="396" y2="490" stroke="#8a8a8a" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="733" cy="164" r="13" fill="#191919"/><text x="733" y="169.0" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">3</text><text x="754" y="170.0" font-size="15" font-weight="700" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">ROUTER</text>
+<rect x="720" y="190" width="330" height="600" rx="12" fill="#f5f5f3" stroke="none" stroke-width="1.5"/>
+<rect x="740" y="240" width="290" height="200" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="760" y="278.0" font-size="19" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Rules version</text>
+<text x="760" y="312.0" font-size="16" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">The written policy as</text>
+<text x="760" y="335.2" font-size="16" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">plain code, with keyword</text>
+<text x="760" y="358.4" font-size="16" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">detectors for free text.</text>
+<rect x="740" y="500" width="290" height="250" rx="12" fill="#eaf2fc" stroke="#257de0" stroke-width="1.5"/>
+<text x="760" y="538.0" font-size="19" font-weight="700" fill="#257de0" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Model version</text>
+<text x="760" y="572.0" font-size="16" font-weight="400" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">A language model with the</text>
+<text x="760" y="595.2" font-size="16" font-weight="400" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">full policy in its prompt.</text>
+<text x="760" y="618.4" font-size="16" font-weight="400" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Free text wrapped in tags</text>
+<text x="760" y="641.6" font-size="16" font-weight="400" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">marked untrusted. Check</text>
+<text x="760" y="664.8" font-size="16" font-weight="400" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">results passed in as hints.</text>
+<path d="M 660 490 L 700 490 L 700 340 L 736 340" fill="none" stroke="#8a8a8a" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M 700 490 L 700 625 L 736 625" fill="none" stroke="#8a8a8a" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="1123" cy="164" r="13" fill="#191919"/><text x="1123" y="169.0" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">4</text><text x="1144" y="170.0" font-size="15" font-weight="700" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">FORMAT CHECK</text>
+<rect x="1110" y="190" width="200" height="600" rx="12" fill="#f5f5f3" stroke="none" stroke-width="1.5"/>
+<rect x="1130" y="380" width="160" height="220" rx="12" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="1150" y="420.0" font-size="18" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Strict JSON</text>
+<text x="1150" y="443.4" font-size="18" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">schema</text>
+<text x="1150" y="480.0" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">One retry, then</text>
+<text x="1150" y="501.8" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">logged as an</text>
+<text x="1150" y="523.5" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">error. Must cite</text>
+<text x="1150" y="545.2" font-size="15" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">the policy rules.</text>
+<path d="M 1030 340 L 1065 340 L 1065 490 L 1126 490" fill="none" stroke="#8a8a8a" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M 1030 625 L 1065 625 L 1065 490" fill="none" stroke="#8a8a8a" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="1383" cy="164" r="13" fill="#191919"/><text x="1383" y="169.0" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">5</text><text x="1404" y="170.0" font-size="15" font-weight="700" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">QUEUE AND SLA</text>
+<rect x="1370" y="200" width="210" height="78" rx="10" fill="#ffffff" stroke="#c4561c" stroke-width="2"/>
+<text x="1384" y="232.0" font-size="15" font-weight="700" fill="#c4561c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Security and legal review</text>
+<text x="1384" y="258.0" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">respond within 1 h</text>
+<path d="M 1290 490 L 1340 490 L 1340 239 L 1366 239" fill="none" stroke="#8a8a8a" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="1370" y="298" width="210" height="78" rx="10" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="1384" y="330.0" font-size="15" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Strategic AI pod</text>
+<text x="1384" y="356.0" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">respond within 1 h</text>
+<path d="M 1290 490 L 1340 490 L 1340 337 L 1366 337" fill="none" stroke="#8a8a8a" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="1370" y="396" width="210" height="78" rx="10" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="1384" y="428.0" font-size="15" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Enterprise sales</text>
+<text x="1384" y="454.0" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">respond within 4 h</text>
+<path d="M 1290 490 L 1340 490 L 1340 435 L 1366 435" fill="none" stroke="#8a8a8a" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="1370" y="494" width="210" height="78" rx="10" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="1384" y="526.0" font-size="15" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Mid-market sales</text>
+<text x="1384" y="552.0" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">respond within 24 h</text>
+<path d="M 1290 490 L 1340 490 L 1340 533 L 1366 533" fill="none" stroke="#8a8a8a" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="1370" y="592" width="210" height="78" rx="10" fill="#ffffff" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="1384" y="624.0" font-size="15" font-weight="700" fill="#191919" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Self-serve nurture</text>
+<text x="1384" y="650.0" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">respond within 72 h</text>
+<path d="M 1290 490 L 1340 490 L 1340 631 L 1366 631" fill="none" stroke="#8a8a8a" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="1370" y="690" width="210" height="78" rx="10" fill="#ffffff" stroke="#1f6f5c" stroke-width="2"/>
+<text x="1384" y="722.0" font-size="15" font-weight="700" fill="#1f6f5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Hold for enrichment</text>
+<text x="1384" y="748.0" font-size="14" font-weight="400" fill="#5c5c5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">respond within 72 h</text>
+<path d="M 1290 490 L 1340 490 L 1340 729 L 1366 729" fill="none" stroke="#8a8a8a" stroke-width="2" marker-end="url(#ah)"/>
+<text x="1370" y="810.0" font-size="14" font-weight="400" fill="#1f6f5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Held when the data</text>
+<text x="1370" y="828.9" font-size="14" font-weight="400" fill="#1f6f5c" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">cannot be trusted.</text>
+</svg>

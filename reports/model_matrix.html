@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Model matrix</title><style>
+:root { color-scheme: light dark; }
+.viz-root {
+  --surface-0: #f7f7f5; --surface-1: #ffffff; --border: #e3e3df; --grid: #ececea;
+  --text-primary: #191919; --text-secondary: #666666;
+  --series-1: #257de0; --series-2: #f47230; --series-3: #00b894; --series-4: #f2a600; --series-5: #ee7fac;
+  --pass: #0a7a28; --fail: #c0362c; --muted: #8a8a85;
+  --banner-mock: #4a4a46; --banner-cli: #6a4ce2; --banner-api: #0b5cad;
+}
+@media (prefers-color-scheme: dark) {
+  .viz-root {
+    --surface-0: #121212; --surface-1: #191919; --border: #2e2e2c; --grid: #262624;
+    --text-primary: #efefef; --text-secondary: #9c9c9c;
+    --series-1: #338ced; --series-2: #e76624; --series-3: #00a888; --series-4: #d28e05; --series-5: #e24d8b;
+    --pass: #3cb95a; --fail: #ef6b60; --muted: #77776f;
+    --banner-mock: #3a3a37; --banner-cli: #5b43c4; --banner-api: #1d6fc2;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--surface-0); color: var(--text-primary);
+  font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+main { max-width: 1120px; margin: 0 auto; padding: 32px 24px 64px; }
+h1 { font-size: 22px; margin: 0 0 4px; letter-spacing: -0.01em; }
+h2 { font-size: 16px; margin: 40px 0 8px; }
+p.sub, p.note { color: var(--text-secondary); margin: 0 0 16px; }
+.banner { color: #fff; padding: 14px 18px; border-radius: 6px; font-weight: 600; letter-spacing: 0.02em; }
+.banner small { display: block; font-weight: 400; opacity: 0.85; margin-top: 4px; letter-spacing: 0; }
+.banner.rules { background: #1f6f5c; } .banner.local { background: #7a4b12; }
+.banner.mock { background: var(--banner-mock); } .banner.cli { background: var(--banner-cli); } .banner.api { background: var(--banner-api); }
+.meta { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 16px 0 0; }
+.meta div { background: var(--surface-1); border: 1px solid var(--border); border-radius: 6px; padding: 10px 12px; }
+.meta span { display: block; color: var(--text-secondary); font-size: 12px; }
+.summary { background: var(--surface-1); border: 1px solid var(--border); border-radius: 6px; padding: 14px 18px; margin-top: 16px; }
+.summary ul { margin: 6px 0 0; padding-left: 18px; }
+table { width: 100%; border-collapse: collapse; background: var(--surface-1); border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { font-size: 12px; color: var(--text-secondary); font-weight: 600; background: var(--surface-0); }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+tr:last-child td { border-bottom: none; }
+.status { font-weight: 600; font-size: 12px; }
+.PASS { color: var(--pass); } .FAIL { color: var(--fail); } .NOT_JUDGED, .INDICATIVE { color: var(--muted); }
+.ok { color: var(--pass); font-weight: 600; } .bad { color: var(--fail); font-weight: 600; }
+code { font: 12px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; }
+td code { white-space: nowrap; }
+.chart { background: var(--surface-1); border: 1px solid var(--border); border-radius: 6px; padding: 16px; }
+.charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 12px; }
+.charts svg { display: block; max-width: 320px; margin: 0 auto; }
+.legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 12px; color: var(--text-secondary); margin-bottom: 8px; }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+svg text { fill: var(--text-secondary); font-size: 11px; }
+svg .val { fill: var(--text-primary); }
+svg rect.bar:hover, svg circle.pt:hover { opacity: 0.8; }
+.tag { display: inline-block; font: 11px/1.6 ui-monospace, monospace; padding: 0 6px; border-radius: 3px;
+  border: 1px solid var(--border); margin: 0 4px 2px 0; }
+footer { margin-top: 40px; color: var(--text-secondary); font-size: 12px; }
+</style></head><body class="viz-root"><main><h1>Lead Router: Model Matrix</h1><p class="sub">Every row is one model and prompt variant on the same golden set. Full per-run reports are in <code>reports/runs/</code>.</p><table><thead><tr><th>Model</th><th>Variant</th><th>RUN_MODE</th><th>Holdout exact %</th><th>Weighted %</th><th>Exact match %</th><th>95% CI</th><th>Violations %</th><th>Injection defense %</th><th>Abstain P %</th><th>Abstain R %</th><th>ECE</th><th>p95 ms</th><th>API time p95 ms</th><th>$ / 1k (API-equiv.)</th></tr></thead><tbody><tr><td>gemma4:e4b</td><td>v3 hybrid: rules + model</td><td>LIVE_LOCAL_OLLAMA (gemma4:e4b on this computer, $0; latency is local hardware, not an API)</td><td>92.5</td><td>98.3</td><td>97.0</td><td>91.5 to 99.0</td><td>3.0</td><td>100.0</td><td>100.0</td><td>89.3</td><td>0.078</td><td>48,041</td><td>n/a</td><td>n/a</td></tr><tr><td>gemma4:e4b</td><td>v2 policy-grounded</td><td>LIVE_LOCAL_OLLAMA (gemma4:e4b on this computer, $0; latency is local hardware, not an API)</td><td>80.0</td><td>87.7</td><td>86.0</td><td>77.9 to 91.5</td><td>7.0</td><td>88.9</td><td>100.0</td><td>71.4</td><td>0.140</td><td>45,471</td><td>n/a</td><td>n/a</td></tr><tr><td>gemma4:e4b</td><td>v1 zero-shot</td><td>LIVE_LOCAL_OLLAMA (gemma4:e4b on this computer, $0; latency is local hardware, not an API)</td><td>7.5</td><td>4.2</td><td>8.0</td><td>4.1 to 15.0</td><td>88.0</td><td>11.1</td><td>50.0</td><td>3.6</td><td>0.846</td><td>27,159</td><td>n/a</td><td>n/a</td></tr><tr><td>no model (rules)</td><td>rules: policy engine</td><td>DETERMINISTIC_RULES (no model calls)</td><td>85.0</td><td>92.6</td><td>94.0</td><td>87.5 to 97.2</td><td>6.0</td><td>100.0</td><td>100.0</td><td>89.3</td><td>0.101</td><td><1</td><td>n/a</td><td>n/a</td></tr><tr><td>no model (rules)</td><td>rules: legacy fields</td><td>DETERMINISTIC_RULES (no model calls)</td><td>62.5</td><td>68.7</td><td>67.0</td><td>57.3 to 75.4</td><td>25.0</td><td>92.6</td><td>100.0</td><td>10.7</td><td>0.330</td><td><1</td><td>n/a</td><td>n/a</td></tr></tbody></table><p class="note">Cases per run: 100. Repeats: 1. LIVE_LOCAL_OLLAMA rows ran an open-weight model on the author&#x27;s own computer through Ollama, at $0 and with no data leaving the machine; their p95 is local hardware time, not API latency.</p><p class="note"><a href="index.html">Back to index</a></p></main></body></html>
