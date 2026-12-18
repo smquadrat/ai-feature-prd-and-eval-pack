@@ -15,11 +15,11 @@ anything.
 
 ## 1. Open the project folder in VS Code
 
-1. Unzip `ai-feature-prd-and-eval-pack.zip` by double-clicking it in Finder. If you keep the
-   project in a GitHub folder already, copy the contents of the new folder over it, so Git sees
-   the changes.
-2. In VS Code, choose File, then Open Folder, select the `ai-feature-prd-and-eval-pack` folder
-   and click Open.
+1. Get the project. In the terminal run
+   `git clone https://github.com/smquadrat/ai-lead-router-eval.git`, or on GitHub choose Code,
+   then Download ZIP, and double-click the zip in Finder.
+2. In VS Code, choose File, then Open Folder, select the `ai-lead-router-eval` folder (or
+   `ai-lead-router-eval-main` if you downloaded the zip) and click Open.
 3. Choose Terminal, then New Terminal. A panel opens at the bottom of the window.
 4. Check you are in the right folder:
 
@@ -27,7 +27,7 @@ anything.
    pwd
    ```
 
-   The line it prints must end with `/ai-feature-prd-and-eval-pack`.
+   The line it prints must end with `/ai-lead-router-eval` (or `/ai-lead-router-eval-main`).
 
 ## 2. Set up Python (about 3 minutes, once)
 

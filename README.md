@@ -24,6 +24,9 @@ a misrouted self-serve lead. v3 also ignored all 27 prompt-injection attempts in
 The company and all 100 leads are synthetic. A one-page summary is in
 [`docs/results_one_pager.pdf`](docs/results_one_pager.pdf).
 
+The lead-router example in my essay [AI agents are only as safe as the company running them](https://sebastianquadrat.com/writing/ai-agents-only-as-safe-as-the-company/)
+comes from this harness. [A short summary of the harness](https://sebastianquadrat.com/work/#router) is on my website.
+
 ## What I learned
 
 Before trying a model I wrote the whole policy as plain code and tuned it until it matched all

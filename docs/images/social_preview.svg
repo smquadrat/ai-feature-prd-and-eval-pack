@@ -46,5 +46,5 @@
 <rect x="640" y="542" width="262.5" height="24" rx="4" fill="#d5dae1"/>
 <text x="912.5" y="560.0" font-size="16" font-weight="600" fill="#5f6b78" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">62.5%</text>
 <text x="64" y="608.0" font-size="13" font-weight="400" fill="#5f6b78" text-anchor="start" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Synthetic test leads. 95% interval on 37 of 40: 80 to 97%.</text>
-<text x="1136" y="608.0" font-size="13" font-weight="400" fill="#5f6b78" text-anchor="end" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">github.com/smquadrat/ai-feature-prd-and-eval-pack</text>
+<text x="1136" y="608.0" font-size="13" font-weight="400" fill="#5f6b78" text-anchor="end" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">github.com/smquadrat/ai-lead-router-eval</text>
 </svg>

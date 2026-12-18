@@ -223,7 +223,7 @@ for i, (lab, v, col, wt, tc) in enumerate(rows):
     b.append(text(bx + w + 10, y + 6, [f"{v:.1f}%"], 16, 700 if i == 0 else 600, tc))
 # footer
 b.append(text(L, 608, ["Synthetic test leads. 95% interval on 37 of 40: 80 to 97%."], 13, 400, MUTED))
-b.append(text(R, 608, ["github.com/smquadrat/ai-feature-prd-and-eval-pack"], 13, 400, MUTED, "end"))
+b.append(text(R, 608, ["github.com/smquadrat/ai-lead-router-eval"], 13, 400, MUTED, "end"))
 open(f"{out}/social_preview.svg", "w").write(svg(W, H, "\n".join(b), "Where should each inbound lead go?"))
 
 # ---------------------------------------------------------------- system architecture (1600 x 980)
